@@ -1,3 +1,5 @@
+## Name: Abishai K C
+## Register No: 212223240002
 # Exp - 6(AAI) - Solving a Stochastic Grid-World Markov Decision Process Using Value Iteration and Policy Iteration
 ## Date: 23/11/2026
 
